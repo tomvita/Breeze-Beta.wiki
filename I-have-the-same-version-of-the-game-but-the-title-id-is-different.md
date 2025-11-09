@@ -10,3 +10,5 @@ For ASM cheats made by others you need slightly more skill as the original is no
 
 For pointer cheats use edit cheat and jump to target, you have to try to make sense of what you see there(some basic skill needed). 
 
+You can practice with a cheat file that is known to be good, just take any cheat file with matching build id that you know correctly.
+
