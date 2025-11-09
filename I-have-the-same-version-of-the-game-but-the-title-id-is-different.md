@@ -1,7 +1,7 @@
 ## Cheat Compatibility Guide
 
 ### Checking Build ID
-Check the **build ID** — if it’s the same, it’s generally safe to use the cheats.  
+Check the **build ID** — if it’s the same, it’s safe to use the cheats.  
 If the build ID is different, it means something has changed.  
 However, since the version is the same, there’s still a good chance the cheats might work.  
 Each cheat should be checked individually to confirm compatibility.
